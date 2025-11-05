@@ -1,0 +1,43 @@
+{
+  "FDS030197": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Marco Pellegrini, Lessingstraße 11, 18209 Bad Doberan, Deutschland",
+    "receiver": "Dragos Caliminte, Calea Floreasca 138, 014192 Bukarest, Rumänien",
+    "price": "4.300 €",
+    "description": "Hersteller: Ducati <br>Typ: Scrambler<br>Fahrgestelnummer: ML015ANM8GT008818 <br>Erstzulassung: 06/2016 <br>KM laut Vorbesitzer: 5.182 km <br>Leistung: 57 kW (77 PS) <br>Hubraum: 803 cm³<br> Das Motorrad ist voll funktionsfähig, kein Umfaller oder Unfall.<br> Niederländische Zulassung. Alle Papiere und Schlüssel sind im Lieferumfang enthalten.",
+    "address": "Dragos Caliminte<br>Calea Floreasca 138<br>014192 Bukarest<br>Rumänien<br>Telefon: +40 722227887",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "05-11-2025",
+    "deliveryDate": "14-11-2025",
+    "pickup": {
+      "street": "Lindenstraat 33",
+      "postal_code": "18209",
+      "city": "Bad Doberan",
+      "country": "Deutschland"
+    },
+    "delivery": {
+      "street": "Calea Floreasca 138",
+      "postal_code": "014192",
+      "city": "Bukarest",
+      "country": "Rumänien"
+    }
+  }
+}
